@@ -9,7 +9,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: brew install xcodegen
-      - run: xcodegen generate
+      - run: xcodegen generate --spec gloc.yml
       - name: Build
         run: |
           xcodebuild -project Gloc.xcodeproj -scheme Gloc -configuration Release \
